@@ -32,54 +32,41 @@ Just copy a raw HTTP request from **Burp Suite** → paste it → click **Run**.
 
 
 Install Python & pip (if not installed):
-
 sudo apt update && sudo apt install -y python3-pip
 
 
 Install Ghauri:
-
 pip3 install ghauri
 ghauri --version
 
 
 ✅ If the version appears, Ghauri is installed correctly.
 
+
 2️⃣ Run Ghauri GUI (.exe)
 
 Download GhauriGUI.exe from the Releases section.
-
 Save it in a permanent folder, e.g. C:\Tools\GhauriGUI.
-
 Double-click GhauriGUI.exe to launch the application.
-
 On the first run, it will automatically create folders:
-
 requests\ → temporary request files
-
 logs\ → scan logs
 
 
 3️⃣ Usage
 
 In Burp Suite, copy the raw HTTP request (GET/POST).
-
 Paste the raw request into the top panel of Ghauri GUI.
-
 Enter the parameter you want to test (e.g., id, shift).
-
 Select Run mode → WSL (kali-linux).
-
 Click Run → scan results will appear in the log panel.
-
 Click Stop to cancel the scan if needed.
 
 
 4️⃣ Notes
 
 ⚠️ WSL mode is required: this .exe relies on Ghauri installed inside Kali Linux via WSL.
-
 🕵️ If you want to inspect payloads in Burp Suite, enable the Proxy option:
-
 http://127.0.0.1:8080
 
 
@@ -90,6 +77,7 @@ http://127.0.0.1:8080
 👨‍💻 Original Author (Core Tool): [Nasir Khan (r0oth3x49)](https://github.com/r0oth3x49/ghauri)
 
 🖼️ GUI Version Maintainer: Raflesiait
+
 
 This project only provides a desktop GUI wrapper.
 All SQL Injection features are powered by the original Ghauri tool.
