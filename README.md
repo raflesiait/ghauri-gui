@@ -70,8 +70,10 @@ Click Stop to cancel the scan if needed.
 http://127.0.0.1:8080
 
 
+
 📂 Scan logs are automatically saved in the logs\ folder.
 
+---
 ✍️ Credits
 
 👨‍💻 Original Author (Core Tool): [Nasir Khan (r0oth3x49)](https://github.com/r0oth3x49/ghauri)
@@ -82,7 +84,7 @@ http://127.0.0.1:8080
 This project only provides a desktop GUI wrapper.
 All SQL Injection features are powered by the original Ghauri tool.
 
-
+---
 📜 License
 
 This project is licensed under the MIT License
