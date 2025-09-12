@@ -6,7 +6,8 @@ built with **Python + PySide6** and packaged as a Windows executable.
 This tool helps penetration testers run SQL Injection scans faster without repeatedly creating request files (`-r`).  
 Just copy a raw HTTP request from **Burp Suite** → paste it → click **Run**. 
 
-https://github.com/raflesiait/ghauri-gui/blob/main/Gharui%20V1.png
+
+![Ghauri GUI – Main Window]([assets/images/ghauri-main-ui.png](https://github.com/raflesiait/ghauri-gui/blob/main/Gharui%20V1.png))
 ---
 
 ## ✨ Features
