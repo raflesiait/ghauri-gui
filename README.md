@@ -7,8 +7,8 @@ This tool helps penetration testers run SQL Injection scans faster without repea
 Just copy a raw HTTP request from **Burp Suite** → paste it → click **Run**. 
 
 
-![Ghauri GUI – Main Window]
-([assets/images/ghauri-main-ui.png](https://github.com/raflesiait/ghauri-gui/blob/main/Gharui%20V1.png))
+![Ghauri GUI v1](https://raw.githubusercontent.com/raflesiait/ghauri-gui/main/Gharui-GUI_V1.png)
+
 ---
 
 ## ✨ Features
