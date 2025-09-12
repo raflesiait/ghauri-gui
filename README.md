@@ -4,8 +4,9 @@ A simple desktop **GUI** for [Ghauri](https://github.com/r0oth3x49/ghauri),
 built with **Python + PySide6** and packaged as a Windows executable.  
 
 This tool helps penetration testers run SQL Injection scans faster without repeatedly creating request files (`-r`).  
-Just copy a raw HTTP request from **Burp Suite** → paste it → click **Run**.  
+Just copy a raw HTTP request from **Burp Suite** → paste it → click **Run**. 
 
+https://github.com/raflesiait/ghauri-gui/blob/main/Gharui%20V1.png
 ---
 
 ## ✨ Features
